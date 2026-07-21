@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Perplexity",
+    "category": "User Research & Discovery",
+    "description": "AI-powered research for competitive analysis, market sizing, and user pain-point discovery.",
+    "link": "https://www.perplexity.ai/",
+    "tags": ["research", "competitive-analysis", "market-sizing"]
+  },
+  {
+    "name": "Dovetail",
+    "category": "User Research & Discovery",
+    "description": "Centralizes user interviews, surveys, and feedback into searchable, tagged insights.",
+    "link": "https://dovetail.com/",
+    "tags": ["user-research", "insights", "qualitative"]
+  },
+  {
+    "name": "Hotjar",
+    "category": "User Research & Discovery",
+    "description": "Heatmaps, session recordings, and feedback widgets to understand real user behavior.",
+    "link": "https://www.hotjar.com/",
+    "tags": ["analytics", "heatmaps", "user-behavior"]
+  },
+  {
+    "name": "Sprig",
+    "category": "User Research & Discovery",
+    "description": "In-product surveys and AI analysis to capture user intent at the moment of interaction.",
+    "link": "https://sprig.com/",
+    "tags": ["surveys", "in-product", "user-feedback"]
+  },
+  {
+    "name": "Maze",
+    "category": "User Research & Discovery",
+    "description": "Rapid usability testing and prototype validation with automated insight reports.",
+    "link": "https://maze.co/",
+    "tags": ["usability-testing", "prototyping", "validation"]
+  },
+  {
+    "name": "ChatGPT",
+    "category": "User Research & Discovery",
+    "description": "Synthesizes research notes, generates personas, and drafts interview guides on demand.",
+    "link": "https://chatgpt.com/",
+    "tags": ["synthesis", "personas", "drafting"]
+  },
+  {
+    "name": "Notion AI",
+    "category": "PRDs, Specs & Documentation",
+    "description": "Drafts, summarizes, and refines PRDs, specs, and meeting notes inside your workspace.",
+    "link": "https://www.notion.com/product/ai",
+    "tags": ["docs", "prd", "summarization"]
+  },
+  {
+    "name": "Coda AI",
+    "category": "PRDs, Specs & Documentation",
+    "description": "AI-assisted docs with built-in tables, automations, and template packs for product specs.",
+    "link": "https://coda.io/product/ai",
+    "tags": ["docs", "automation", "templates"]
+  },
+  {
+    "name": "Gamma",
+    "category": "PRDs, Specs & Documentation",
+    "description": "Generates polished decks and documents from prompts for stakeholder communication.",
+    "link": "https://gamma.app/",
+    "tags": ["presentations", "decks", "stakeholder-comms"]
+  },
+  {
+    "name": "Scribe",
+    "category": "PRDs, Specs & Documentation",
+    "description": "Auto-generates step-by-step process docs and SOPs from screen recordings.",
+    "link": "https://scribehow.com/",
+    "tags": ["process-docs", "sops", "screen-capture"]
+  },
+  {
+    "name": "Tettra",
+    "category": "PRDs, Specs & Documentation",
+    "description": "Internal knowledge base with AI answers for product context and decision history.",
+    "link": "https://tettra.com/",
+    "tags": ["knowledge-base", "internal-wiki", "context"]
+  },
+  {
+    "name": "Miro AI",
+    "category": "PRDs, Specs & Documentation",
+    "description": "AI-powered whiteboard for brainstorming, mapping user flows, and clustering sticky notes.",
+    "link": "https://miro.com/ai/",
+    "tags": ["whiteboard", "brainstorming", "user-flows"]
+  },
+  {
+    "name": "Productboard",
+    "category": "Roadmapping & Prioritization",
+    "description": "Connects user feedback to features and uses AI to surface prioritization signals.",
+    "link": "https://www.productboard.com/",
+    "tags": ["roadmap", "prioritization", "feedback"]
+  },
+  {
+    "name": "Linear",
+    "category": "Roadmapping & Prioritization",
+    "description": "Fast issue tracking with AI triage, auto-labeling, and project-level views.",
+    "link": "https://linear.app/",
+    "tags": ["issue-tracking", "triage", "project-management"]
+  },
+  {
+    "name": "Jira AI",
+    "category": "Roadmapping & Prioritization",
+    "description": "AI-assisted backlog grooming, smart summaries, and sprint planning inside Atlassian.",
+    "link": "https://www.atlassian.com/software/jira",
+    "tags": ["backlog", "sprint-planning", "atlassian"]
+  },
+  {
+    "name": "Airfocus",
+    "category": "Roadmapping & Prioritization",
+    "description": "Prioritization frameworks and roadmapping with built-in scoring and stakeholder views.",
+    "link": "https://airfocus.com/",
+    "tags": ["prioritization", "scoring", "roadmap"]
+  },
+  {
+    "name": "Aha!",
+    "category": "Roadmapping & Prioritization",
+    "description": "Strategy-to-execution platform for roadmaps, goals, and release planning.",
+    "link": "https://www.aha.io/",
+    "tags": ["strategy", "roadmap", "release-planning"]
+  },
+  {
+    "name": "Amplitude",
+    "category": "Analytics & Experimentation",
+    "description": "Product analytics with AI-powered insights, funnel analysis, and cohort exploration.",
+    "link": "https://amplitude.com/",
+    "tags": ["analytics", "funnels", "cohorts"]
+  },
+  {
+    "name": "Mixpanel",
+    "category": "Analytics & Experimentation",
+    "description": "Event-based analytics for tracking feature adoption, retention, and conversion.",
+    "link": "https://mixpanel.com/",
+    "tags": ["analytics", "retention", "conversion"]
+  },
+  {
+    "name": "PostHog",
+    "category": "Analytics & Experimentation",
+    "description": "Open-source product analytics, feature flags, A/B testing, and session replay in one platform.",
+    "link": "https://posthog.com/",
+    "tags": ["analytics", "feature-flags", "experimentation"]
+  },
+  {
+    "name": "Statsig",
+    "category": "Analytics & Experimentation",
+    "description": "Feature gates, experiments, and automated metric analysis for data-driven product decisions.",
+    "link": "https://statsig.com/",
+    "tags": ["experimentation", "feature-gates", "metrics"]
+  },
+  {
+    "name": "Pendo",
+    "category": "Analytics & Experimentation",
+    "description": "In-app guides, usage analytics, and feedback collection tied to product adoption metrics.",
+    "link": "https://www.pendo.io/",
+    "tags": ["analytics", "in-app-guides", "adoption"]
+  },
+  {
+    "name": "FullStory",
+    "category": "Analytics & Experimentation",
+    "description": "Session replay and frustration signals to diagnose UX issues and conversion drops.",
+    "link": "https://www.fullstory.com/",
+    "tags": ["session-replay", "ux", "conversion"]
+  },
+  {
+    "name": "Zapier",
+    "category": "Workflow Automation & Integration",
+    "description": "No-code automation connecting product tools, alerts, and cross-team handoffs.",
+    "link": "https://zapier.com/",
+    "tags": ["automation", "integrations", "no-code"]
+  },
+  {
+    "name": "n8n",
+    "category": "Workflow Automation & Integration",
+    "description": "Open-source workflow engine for custom product ops pipelines and data syncs.",
+    "link": "https://n8n.io/",
+    "tags": ["automation", "open-source", "pipelines"]
+  },
+  {
+    "name": "Make",
+    "category": "Workflow Automation & Integration",
+    "description": "Visual scenario builder for multi-step automations across product and business tools.",
+    "link": "https://www.make.com/",
+    "tags": ["automation", "visual-workflows", "integrations"]
+  },
+  {
+    "name": "Slack AI",
+    "category": "Workflow Automation & Integration",
+    "description": "Summarizes threads, surfaces decisions, and automates channel-based product workflows.",
+    "link": "https://slack.com/features/ai",
+    "tags": ["communication", "summaries", "workflows"]
+  },
+  {
+    "name": "Loom AI",
+    "category": "Workflow Automation & Integration",
+    "description": "Auto-generates titles, summaries, and chapters for async video updates and walkthroughs.",
+    "link": "https://www.loom.com/ai",
+    "tags": ["video", "async", "communication"]
+  },
+  {
+    "name": "Reclaim AI",
+    "category": "Workflow Automation & Integration",
+    "description": "Smart calendar automation that protects focus time and auto-schedules recurring PM rituals.",
+    "link": "https://reclaim.ai/",
+    "tags": ["calendar", "scheduling", "focus-time"]
+  }
+]
